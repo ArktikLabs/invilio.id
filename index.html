@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Invilio — Undangan Digital yang Bikin Tamu Bilang WOW</title>
+    <meta name="title" content="Invilio — Undangan Digital yang Bikin Tamu Bilang WOW" />
+    <meta name="description" content="Buat undangan pernikahan digital yang cantik, kelola RSVP, dan terima amplop digital — semua dalam satu platform." />
+    <meta name="keywords" content="undangan digital, pernikahan, wedding invitation, rsvp online, invilio, undangan online" />
+    <meta name="author" content="Invilio" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://invilio.id/" />
+    <meta property="og:title" content="Invilio — Undangan Digital yang Bikin Tamu Bilang WOW" />
+    <meta property="og:description" content="Buat undangan pernikahan digital yang cantik, kelola RSVP, dan terima amplop digital — semua dalam satu platform." />
+    <meta property="og:image" content="https://invilio.id/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://invilio.id/" />
+    <meta property="twitter:title" content="Invilio — Undangan Digital yang Bikin Tamu Bilang WOW" />
+    <meta property="twitter:description" content="Buat undangan pernikahan digital yang cantik, kelola RSVP, dan terima amplop digital — semua dalam satu platform." />
+    <meta property="twitter:image" content="https://invilio.id/og-image.jpg" />
+    
+    <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              rose: {
+                50: '#fff1f2',
+                100: '#ffe4e6',
+                200: '#fecdd3',
+                300: '#fda4af',
+                400: '#fb7185',
+                500: '#f43f5e', // Brand Primary
+                600: '#e11d48',
+                900: '#881337',
+              },
+              stone: {
+                850: '#1c1917',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+      .fade-in-section {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        will-change: opacity, visibility;
+      }
+      .fade-in-section.is-visible {
+        opacity: 1;
+        transform: none;
+      }
+    </style>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://invilio.id/#organization",
+            "name": "Invilio",
+            "url": "https://invilio.id",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://invilio.id/logo.png"
+            },
+            "description": "Platform undangan pernikahan digital premium.",
+            "email": "hello@invilio.id",
+            "sameAs": [
+              "https://instagram.com/invilio.id"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "hello@invilio.id",
+              "contactType": "customer support"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Invilio",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Web",
+            "description": "Platform undangan pernikahan digital premium dengan desain elegan dan fitur manajemen RSVP.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "IDR",
+              "availability": "https://schema.org/PreOrder"
+            }
+          }
+        ]
+      }
+    </script>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-stone-50 text-stone-800 antialiased selection:bg-rose-200 selection:text-rose-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
